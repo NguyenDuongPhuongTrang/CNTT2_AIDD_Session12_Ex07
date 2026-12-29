@@ -2,8 +2,8 @@
 
 Mức AI: AI-0 khi viết test cốt lõi, chạy cho đỏ, đọc diff và commit; AI-2 khi giao agent viết code cho xanh.
 
-- Họ tên: [Điền họ tên]
-- Lớp: [Điền lớp]
+- Họ tên: Nguyễn Dương Phương Trang
+- Lớp: CNTT2
 - Antigravity IDE (bản, nếu xem được ở mục giới thiệu của IDE; không thấy thì ghi "không thấy"): không thấy
 - Mô hình agent đang chọn trong ô nhập của agent: Gemini Helium (High)
 
